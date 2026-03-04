@@ -1,3 +1,15 @@
 <resources>
     <string name="app_name">VKproject</string>
+
+    <string name="hint_input">Введите текст или номер телефона</string>
+    <string name="btn_open_second">Открыть вторую Activity</string>
+    <string name="btn_call_friend">Позвонить другу</string>
+    <string name="btn_share_text">Поделиться текстом</string>
+
+    <string name="error_empty_field">Поле не может быть пустым</string>
+    <string name="error_empty_phone">Введите номер телефона</string>
+    <string name="error_invalid_phone">Некорректный номер телефона</string>
+    <string name="error_nothing_to_share">Нечего отправлять</string>
+
+    <string name="share_chooser_title">Поделиться через…</string>
 </resources>
